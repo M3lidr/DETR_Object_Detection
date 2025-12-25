@@ -174,3 +174,4 @@ python scripts/evaluate_all_comprehensive.py
 - `predictions/` - Visualization images with GT and predictions
 
 **EXPERIMENT_SUMMARY.md** and **master_report.json** are generated for comprehensive experiment tracking.
+# DETR_Object_Detection
