@@ -1,4 +1,4 @@
-# Assignment 3 - Moved Object Detection Using DETR
+# Moved Object Detection Using DETR
 
 ## Overview
 This project implements an end-to-end DETR (Detection Transformer) pipeline to detect objects that have moved between two frames of surveillance footage from the VIRAT dataset.
@@ -174,4 +174,5 @@ python scripts/evaluate_all_comprehensive.py
 - `predictions/` - Visualization images with GT and predictions
 
 **EXPERIMENT_SUMMARY.md** and **master_report.json** are generated for comprehensive experiment tracking.
+
 # DETR_Object_Detection
